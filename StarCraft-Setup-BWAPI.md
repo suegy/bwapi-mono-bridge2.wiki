@@ -26,6 +26,38 @@ Now its time to test if everything works so far:
   * If everything worked to game will pop up as a 640x480 window, if it goes full screen you missed switching on `W-mode` in the Launcher. If the game does not start check that the Launcher has admin priviliges and that the install path in the setings screen is correct.
 * Quit the game... We now are ready to set up BWAPI and a template project
 
+After having all the basics installed building the example Client and testing it is  the next step.
+* open the "Example Project" solution and build the ExampleAIClient in *Release Mode*.
+* in `C:\Users\[User]\Documents\Projects\BWAPI\[Release]` you will find the `ExampleAiClient.exe`
+* start Chaos Launcher
+* make sure the "Release" BWAPI injector is selected
+* start the game
+* start the ExampleAiClient by double clicking it
+* the Command Window should now show something like this:
+```
+Connecting...
+0 | 6692 | 0 | 27603503
+1 | 0 | 0 | 0
+2 | 0 | 0 | 0
+3 | 0 | 0 | 0
+4 | 0 | 0 | 0
+5 | 0 | 0 | 0
+6 | 0 | 0 | 0
+7 | 0 | 0 | 0
+Connected
+Connection successful
+waiting to enter match
+```
+* now start a "MultiPlayer Game"
+* Select "Expasion Mode"
+* Select "Direct IP"
+* everything now depends basically on what you want to do, however the human player will be controlled by the ExampleAI
+* if you see a printout on screen showing some statistics and the command promt contains `starting match!` everything worked.
+
+### What to do next:
+* you could develop your own agent using BWAPI and programming it in `C++`
+* you could set up the [BWAPI-Mono-Bridge](MonoBridge-Setup) to develop in `C#` and use [POSH-sharp](https://github.com/suegy/posh-sharp/wiki) to develop behaviour-based agents
+
 
 
 
