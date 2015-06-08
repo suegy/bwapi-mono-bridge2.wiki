@@ -13,7 +13,7 @@ This project is based on the original [bwapi-mono-bridge](http://code.google.com
 It just updates the code so that you can run the latest version of BWAPI 3.7.4 with mono and Visual Studio 2010.
 
 _[09/2014] We are currently thinking of upgrading the wrapper to be able to work with BWAPI 4.0.1_
-
+_[06/2015] Upgrade currently not possible due to some issues of BWAPI and C++11 and SWIG
 
 
 The project was created so that other people can easily use BWAPI 3.7.4 with mono as well.
