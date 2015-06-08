@@ -8,8 +8,19 @@ If you have setup [StartCraft and BWAPI](StarCraft-Setup-BWAPI) you can continue
     * if you want to debug your bot you also need to install [Visual Studio 2008 express](https://go.microsoft.com/?linkid=7729279)
      (ChaosLauncher needs VisualStudio 2008 for the injector to work otherwise it will complain)
 
-## Building a Bridge:
+## Building a Bridge (Part a):
 * in your BWAPI folder create a folder called `bwapi-mono-bridge2`
 * either dowload the BWAPI Bridge as an archive and extract in the bwapi folder into the bridge folder or `git clone https://github.com/suegy/bwapi-mono-bridge2.git`into the same folder
+
+Now you have two options either building the bridge yourself from source or to continue from [here].
+
+## Building a Bridge (Part b):
+* to build a wrapper for BWAPI (written in C++) to be used with [POSH-sharp] or any other framework written in `Csharp` you could either wrap every class yourself or automate this using [SWIG](http://www.swig.org). Because its way easier to maintain we are using SWIG.
+* the bridge was tested with SWIG 3.0.5 and 2.0.9, so best download [SWIG 3.0.5](http://sourceforge.net/projects/swig/files/swigwin/swigwin-3.0.5/swigwin-3.0.5.zip/download)
+* extract SWIG somewhere you can remeber, again let's assume you put it here: `C:\Program Files (x86)\swigwin-3.0.5`
+*go into your bridge folder (`C:\Users\[User]\Documents\Projects\BWAPI\bwapi-mono-bridge2`) it contains three folders:
+    * *required* contains _bits'n'bobs_ you might need to set everything up. I collected some of those external dependancies in case a server goes dark
+    * *Source* contains everything we need to build the bridge and a template bot class
+    * *Release* comes with a pre-build bridge so if you don't want to build it yourself you can skip the next step and continue after build [here]
 
 
