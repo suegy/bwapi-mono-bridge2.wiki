@@ -13,9 +13,10 @@ This project is based on the original [bwapi-mono-bridge](http://code.google.com
 
 The project uses the version of BWAPI which is still used in tournaments like [SSCAI](http://www.sscaitournament.com/) or [AIIDE StarCraft competition](http://webdocs.cs.ualberta.ca/~cdavid/starcraftaicomp/)
 
+___
 
 _[09/2014] We are currently thinking of upgrading the wrapper to be able to work with BWAPI 4.0.1_
 
-_[06/2015] Upgrade currently not possible due to some issues of BWAPI and C++11 and SWIG
+_[06/2015] Upgrade currently not possible due to some issues of BWAPI and C++11 and SWIG_
 
 
