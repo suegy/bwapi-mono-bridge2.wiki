@@ -11,6 +11,20 @@ If you have setup [StartCraft and BWAPI](StarCraft-Setup-BWAPI) you can continue
 ## Building a Bridge (Part a):
 * in your BWAPI folder create a folder called `bwapi-mono-bridge2`
 * either dowload the BWAPI Bridge as an archive and extract in the bwapi folder into the bridge folder or `git clone https://github.com/suegy/bwapi-mono-bridge2.git`into the same folder
+* patch the following file `BWAPI 3.7.4\include\BWTA\RectangeArray.h`:
+
+> 175  void RectangleArray<Type>::setItem(unsigned int x, unsigned int y, Type* item)
+> 176  {
+> 177  -- this->getColumn(x)[y] = item;
+> 177  ++ this->getColumn(x)[y] = *item;
+> 178  }
+
+> 218  for (unsigned int x = 0; x < this->getWidth(); x++)
+> 219  {
+> 220  --      char ch = this->getColumn(x)[y];
+> 220  ++      char ch = (char) this->getColumn(x)[y];
+> 221        fprintf_s(f, "%c", ch);
+> 222  }
 
 Now you have two options either building the bridge yourself from source or to continue from [here](CsharpAI).
 
