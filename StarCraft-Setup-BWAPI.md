@@ -59,6 +59,15 @@ waiting to enter match
 * you could develop your own agent using BWAPI and programming it in `C++`
 * you could set up the [BWAPI-Mono-Bridge](MonoBridge-Setup) to develop in `C#` and use [POSH-sharp](https://github.com/suegy/posh-sharp/wiki) to develop behaviour-based agents
 
+# Note:
+* if you get following error:
+
+> Could not load Plugin "C:\StarCraft\Chaoslauncher\BWAPI_ChaosLauncherInjectord.bwl"
+> Error: This application has failed to start because the application configuration is incorrect. 
+> Reinstalling the application may fix this problem. (14001)
+
+check that you installed Visual Studio 2008 (express) or if you do not want to inject debug code remove the `BWAPI_ChaosLauncherInjectord.bwl` file from the ChaosLauncher folder 
+
 
 
 
