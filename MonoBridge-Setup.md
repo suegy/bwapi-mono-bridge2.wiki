@@ -12,7 +12,7 @@ If you have setup [StartCraft and BWAPI](StarCraft-Setup-BWAPI) you can continue
 * in your BWAPI folder create a folder called `bwapi-mono-bridge2`
 * either dowload the BWAPI Bridge as an archive and extract in the bwapi folder into the bridge folder or `git clone https://github.com/suegy/bwapi-mono-bridge2.git`into the same folder
 
-Now you have two options either building the bridge yourself from source or to continue from [here].
+Now you have two options either building the bridge yourself from source or to continue from [here](CsharpAI).
 
 ## Building a Bridge (Part b):
 * to build a wrapper for BWAPI (written in C++) to be used with [POSH-sharp] or any other framework written in `Csharp` you could either wrap every class yourself or automate this using [SWIG](http://www.swig.org). Because its way easier to maintain we are using SWIG.
@@ -21,7 +21,7 @@ Now you have two options either building the bridge yourself from source or to c
 * your bridge folder (`C:\Users\[User]\Documents\Projects\BWAPI\bwapi-mono-bridge2`) contains three sub-folders:
     * *required* contains _bits'n'bobs_ you might need to set everything up. I collected some of those external dependancies in case a server goes dark
     * *Source* contains everything we need to build the bridge and a template bot class
-    * *Release* comes with a pre-build bridge so if you don't want to build it yourself you can skip the next step and continue after build [here]
+    * *Release* comes with a pre-build bridge so if you don't want to build it yourself you can skip the next step and continue after build [here](CsharpAI)
 * navigate into `Source\Common\SWIG`
 * with an editor open the batch file `BuildInterface.bat`
     * change the `SWIGPATH=[path]` to where you extracted your swig archive to and save this change
@@ -31,6 +31,9 @@ Now you have two options either building the bridge yourself from source or to c
 * open a command promt and navigate to the `BuildInterface.bat` and execute it.
 * If everything works Csharp class files should be created in Classes and the three C++ wrapper classes should be in Wrappers.
   * if the build does not work check the command log in the promt if nothing is visible and no files are created check your firewall and virus scanner setting that `swig.exe` is not blocked
+
+Now everthing is in place for building your own Csharp based agent using the BWAPI-mono-Bridge2.
+Continue [here](CsharpAI) for setting up an StarCraft agent.
 
 
 
