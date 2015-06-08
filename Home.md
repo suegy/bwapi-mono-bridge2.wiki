@@ -15,6 +15,7 @@ The project uses the version of BWAPI which is still used in tournaments like [S
 
 
 _[09/2014] We are currently thinking of upgrading the wrapper to be able to work with BWAPI 4.0.1_
+
 _[06/2015] Upgrade currently not possible due to some issues of BWAPI and C++11 and SWIG
 
 
