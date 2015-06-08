@@ -1,10 +1,10 @@
-This howto works only on Windows machines. There should be a way to get it working on Mac and Linux using Wine.
+This howto works only on Windows machines. There should be a way to get it working on Mac and Linux using Wine. Initially the idea was to upgrade this version to BWAPI4 but due to some issues with C++11 and SWIG and how BWAPI is currently providing its header files, I am unable (probably a skill issue on my side to upgrade).
 
 ### Required:
 * StarCraft with the Broodwars Expansion
   * patch the game to Version 1.16.1 
-* Visual Studio 2013 (Express)
-* [BWAPI 4.1.1Beta](https://github.com/bwapi/bwapi/releases/download/v4.1.1-Beta/BWAPI_411B_nosetup.7z)
+* Visual Studio 2010 (Express) and if you want BWAPI Injector in Debug Mode Visual Studio 2008 (Express)
+* [BWAPI 3.7.4](https://github.com/bwapi/bwapi/releases/download/v3.7.4/BWAPI.3.7.4.7z)
 
 ### Setup the Environment:
 * Install the game and patch to version 1.16.1 
@@ -16,6 +16,7 @@ This howto works only on Windows machines. There should be a way to get it worki
   * give the Chaos Launcher admin priviliges otherwise some things simply won't work
 * Copy all files from inside `C:\Users\[User]\Documents\Projects\BWAPI\Starcraft` into `C:\Program Files (x86)\StarCraft` *(do not copy the folder like you did with the Chaos Launcher)*
 * install `C:\Users\[User]\Documents\Projects\BWAPI\vcredist_x86` as well otherwise you could run into an issue where the game will tell you you are missing a library
+* if you want to run debug builds you need to install Visual Studio 2008 (Express) 
 
 Now its time to test if everything works so far:
 * Start the Chaos Launcher
