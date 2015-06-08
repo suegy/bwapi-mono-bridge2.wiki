@@ -1,8 +1,8 @@
 # Setting up Visual Studio 2010 to build your own StarCraft AI
-> This page concentrates on configuring VisualStudio 2010 to build an example AI and configure everthing to build and test your own agents.
+> This page concentrates on configuring VisualStudio 2010 to build an example AI and configure everything to build and test your own agents.
 
-## Prerequisits:
-* have StarCraft [installed](StarCraft-Setup-BWAPI) and patched it to vesion 1.16.1
+## Prerequisites:
+* have StarCraft [installed](StarCraft-Setup-BWAPI) and patched it to version 1.16.1
 * downloaded and installed BWAPI and the [BWAPI-mono-Bridge2](MonoBridge-Setup)
 * Visual Studio 2010 (express)  [[download VS2010 express](http://go.microsoft.com/?linkid=9709969)]
 
@@ -19,7 +19,14 @@
     * `git clone https://github.com/suegy/scbot.git` into `scbot.git`
 * open the *bwapi-clr-client* Solution in `\bwapi-mono-bridge2.git\Source\bwapi-clr-client`
 
-> If you do not want to or forgot to setup the POSHBots you will get an error message that two projects could > not be found: *POSH-Launcher* and *POSH-StarCraftBot*
+> **NOTE:** currently all bots in Client Mode require Visual Studio to be run as Administrator. So if you want to test out or develop start VS with admin rights to be able to connect your bot to the game.
+
+> If you do not want to, or forgot to setup the POSHBots you will get an error message that two projects could > not be found: *POSH-Launcher* and *POSH-StarCraftBot*
 
 * If you do not want to use POSH simply remove those projects. However, if you just made a mistake or renamed the *scbot.git* folder, still remove both projects but then add them anew with the correct path by right clicking on the Solution in Visual Studio -> "Add..." -> "Existing Project" and then select the directory where you put each project.
+* now simply start the ChaosLauncher in admin mode and select the "Release" injector.
+* compile first bwapii-native then bwapi-clr and then tesbot
+* right click on testbot and select "Debug" and run the testbot.
+
+
 
