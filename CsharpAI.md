@@ -19,7 +19,7 @@
     * `git clone https://github.com/suegy/scbot.git` into `scbot.git`
 * open the *bwapi-clr-client* Solution in `\bwapi-mono-bridge2.git\Source\bwapi-clr-client`
 
-> **NOTE:** currently all bots in Client Mode require Visual Studio to be run as Administrator. So if you want to test out or develop start VS with admin rights to be able to connect your bot to the game.
+> **NOTE:** currently all bots in Client Mode require Visual Studio to be run as Administrator. So, if you want to test your agent you need to start VS with admin rights. Otherwise your client is not able to inject the information into the game.
 
 > If you do not want to, or forgot to setup the POSHBots you will get an error message that two projects could > not be found: *POSH-Launcher* and *POSH-StarCraftBot*
 
