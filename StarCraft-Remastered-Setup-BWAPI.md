@@ -1,59 +1,23 @@
 Based on the Tutorial from the Nice people over at [Hondy Groghut Stuff](https://hondygroghut.wordpress.com/) we can now also use Starcraft BW Remastered
 
 
-Main Bot/AI plan:
-
-1) How to start, 
-1.a) Download required packages, 
-1.b) How to install them, 
-1.c) How to correct configure. 
-2) My first Bot/AI, 
-2.a) For beginners, 
-2.b) Launch the Bot/AI. 
-3) Thanks.
 
 
+* Download required packages:
 
-1.a) Download required packages:
+  * Download the game ( requires ~7Gb space)
+    There is a link to download the game from official web:
+    [StarCraft Installer](https://www.battle.net/download/getInstallerForGame?os=win&locale=enUS&version=LIVE&gameProgram=STARCRAFT&id=193033459.1482448021)
 
-At first we have to download the game (now is free so take a let’s and enjoy!):
-Game required ~7Gb space right now, because it is a remastered version now.
-There is a link to download the game from official web:
-[https://www.battle.net/download/getInstallerForGame?os=win&locale=enUS&version=LIVE&gameProgram=STARCRAFT&id=193033459.1482448021](https://www.battle.net/download/getInstallerForGame?os=win&locale=enUS&version=LIVE&gameProgram=STARCRAFT&id=193033459.1482448021)
-
-Next we should have game version equal to 1.16.1 so we have to download old patches too.
-
-BroodWar v1.16.1 link:
-[http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
-
-If you wanna make bots in StarCraft v1.16.1 there is a link:
-[http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe](http://ftp.blizzard.com/pub/starcraft/patches/PC/SC-1161.exe)
-
-If you don’t have development enviroment yet. You can download it too from this link (warrning! disc space ~5Gb+ required):
-https://download.visualstudio.microsoft.com/download/pr/11152782/045b56eb413191d03850ecc425172a7d/vs_Community.exe
-
-Last downloading step is a required that is a BW API. Link to instalation version you can find here:
-https://github.com/bwapi/bwapi/releases/download/v4.2.0/BWAPI_420_Setup.exe
-
-If you want to compile API with full debug information, you have to download API source and compile it with debug state (API source in this link):
-https://github.com/bwapi/bwapi/archive/v4.2.0.zip
-
-If all you have now you can go to installation step.
-
-1.b) How to install them:
-
-When you downloaded and installed game. You can take two another different steps to downgrade the game (unfortunately it is required to BWAPI).
-
-— Basic Step —
-
-Game Preparing: 
-In basic step you have to go to the game installation folder (you can find there 2 CD MPQ format and game files – mainly is this path “C:\Program Files (x86)\StarCraft”).
-
-When you will be in there you have to rename this files:
-
-BroodWar.mpq –> BroodWar.exe
-StarCraft.mpq –> Install.exe
-Next step will be game installation:
+* Next we should have game version equal to 1.16.1 so we have to download old patches too.
+    [BW-1161 patch](http://ftp.blizzard.com/pub/broodwar/patches/PC/BW-1161.exe)
+* Installation for Use With BWAPI:
+  * downloaded and install the game 
+  * go to the game installation folder (you can find there 2 CD MPQ format and game files – mainly is this path `C:\Program Files (x86)\StarCraft`).
+  * rename the files:
+    `BroodWar.mpq –> BroodWar.exe`
+    `StarCraft.mpq –> Install.exe`
+* Next step will be game installation:
 -Run “Install.exe”,
 -If you want the same path (it will overwrite remastered version if you press default path – probably this “C:\Program Files (x86)\StarCraft”),
 but I prefer to install in another location like “C:\StarCraft” or “C:\Games\StarCraft”.
