@@ -23,19 +23,3 @@ Based on the Tutorial from the Nice people over at [Hondy Groghut Stuff](https:/
     * run the `BroodWar.exe` and install BroodWar expansion too
   * update the game by installing 1.16.1 game patch
   * rename install files back their original mpq and copy them into bw 1.16.1 directory
-
-
-In this step required additional tools. There is a link to download MPQ Editor:
-http://zezula.net/download/mpqediten64.zip
-and list files (required).
-http://zezula.net/download/listfiles.zip
-
-Run unpacked editor with list files and configure pathes (required to lookup files from mpq).
-Go to remastered game path (default “C:\Program Files (x86)\StarCraft”) and open BroodWar.mpq (if you want Starcraft without expansion then StarCraft.mpq).
-When you opened archive with know names (with corrected file list path configuring) go to “files” directory,
-Make directory for StarCraft game (eg “C:\StarCraft” or “C:\Games\StarCraft”) and unpack all files there (form “files” directory – placed on archive).
-Go into unpacked starcaft directory and delete “fonts” directory (it’s optional but it isn’t in use).
-Next copy this files from remastered path “StarDat.mpq”, “BroodWar.mpq” (optional if you don’t want to use exapnsion set), “StarCraft.mpq” into unpacked directory.
-Run “StarCraft.exe” and leave game (It should ask you to pass CD).
-Next go to download directory and install patch 1.16.1 (if patch don’t auto-update then you have to run “StarEdit.exe” – this should correct missing path to patching).
-
