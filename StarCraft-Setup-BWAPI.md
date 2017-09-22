@@ -3,6 +3,7 @@ This howto works only on Windows machines. There should be a way to get it worki
 ### Required:
 * StarCraft with the Broodwars Expansion
   * patch the game to Version 1.16.1 
+* Alternatively use the free [StarCraft Remastered](StarCraft-Remastered-Setup-BWAPI) 
 * Visual Studio 2010 (Express) and if you want BWAPI Injector in Debug Mode Visual Studio 2008 (Express)
 * [BWAPI 3.7.4](https://github.com/bwapi/bwapi/releases/download/v3.7.4/BWAPI.3.7.4.7z)
 
