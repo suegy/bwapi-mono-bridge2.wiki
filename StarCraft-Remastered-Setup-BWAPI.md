@@ -22,4 +22,8 @@ Based on the Tutorial from the Nice people over at [Hondy Groghut Stuff](https:/
     * upon installation use universal key “1234567890123”
     * run the `BroodWar.exe` and install BroodWar expansion too
   * update the game by installing 1.16.1 game patch
-  * rename install files back their original mpq and copy them into bw 1.16.1 directory
+  * rename the files:
+    `BroodWar.exe –> BroodWar.mpq`
+    `Install.exe -> StarCraft.mpq` 
+  * copy them into bw 1.16.1 directory
+  * set up your bots or play 
