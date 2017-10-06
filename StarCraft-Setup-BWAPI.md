@@ -17,7 +17,7 @@ This howto works only on Windows machines. There should be a way to get it worki
   * give the Chaos Launcher admin priviliges otherwise some things simply won't work
 * Copy all files from inside `C:\Users\[User]\Documents\Projects\BWAPI\Starcraft` into `C:\Program Files (x86)\StarCraft` *(do not copy the folder like you did with the Chaos Launcher)*
 * install `C:\Users\[User]\Documents\Projects\BWAPI\vcredist_x86` as well otherwise you could run into an issue where the game will tell you you are missing a library
-* copy the four files ('mpfr-vc90-mt-gd.dll','mpfr-vc90-mt.dll','gmp-vc90-mt-gd.dll','gmp-vc90-mt.dll') from the BWAPI **WINDOWS** into two of your Windows installation folders ('system32','SysWOW64')
+* copy the four files (`mpfr-vc90-mt-gd.dll`,`mpfr-vc90-mt.dll`,`gmp-vc90-mt-gd.dll`,`gmp-vc90-mt.dll`) from the BWAPI **WINDOWS** into two of your Windows installation folders (`system32`,`SysWOW64`)
 * if you want to run debug builds you need to install Visual Studio 2008 (Express) 
 
 Now its time to test if everything works so far:
